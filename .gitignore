@@ -1,1 +1,7 @@
-__pycache__
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+results/new_search*/
+executed/
+*Zone.Identifier

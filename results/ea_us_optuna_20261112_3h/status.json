@@ -1,0 +1,232 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-11-12T12:28:51.578610+00:00",
+  "budget_seconds": 10800.0,
+  "study_name": "ea_us_200001_202607",
+  "sampler_seed": 20261112,
+  "particles": 1000,
+  "n_jobs": 1,
+  "sample_start": "2000-01-31",
+  "sample_end": "2026-07-31",
+  "months": 319,
+  "objective": "maximize np.mean(np.mean(llh, axis=1))",
+  "objective_note": "Mean particle observation log-density with zero horizon padding; not marginal log-likelihood.",
+  "scaling": "full-sample min-max to [0,2]",
+  "columns": [
+    "eurostoxx50_real",
+    "sp500_real",
+    "ea_real_rate",
+    "us_real_rate",
+    "real_fx_eur_per_usd"
+  ],
+  "search_space": {
+    "sigma_y1_coef": [
+      0.1,
+      0.5,
+      1
+    ],
+    "sigma_y2_coef": [
+      0.1,
+      0.5,
+      1
+    ],
+    "sigma_y3_coef": [
+      0.1,
+      0.5,
+      1
+    ],
+    "sigma_y4_coef": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_y1": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_y2": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_y3": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_y4": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_delta_d": [
+      0.1,
+      0.5,
+      1
+    ],
+    "mu_delta_f": [
+      0.1,
+      0.5,
+      1
+    ],
+    "d_1": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "d_2": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "d_3": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "d_4": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "f_1": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "f_2": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "f_3": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "f_4": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "ad_1": [
+      0,
+      0.5,
+      1
+    ],
+    "ad_2": [
+      0,
+      0.5,
+      1
+    ],
+    "ad_3": [
+      0,
+      0.5,
+      1
+    ],
+    "ad_4": [
+      0,
+      0.5,
+      1
+    ],
+    "bd_1": [
+      0,
+      0.5,
+      1
+    ],
+    "bd_2": [
+      0,
+      0.5,
+      1
+    ],
+    "bd_3": [
+      0,
+      0.5,
+      1
+    ],
+    "bd_4": [
+      0,
+      0.5,
+      1
+    ],
+    "af_1": [
+      0,
+      0.5,
+      1
+    ],
+    "af_2": [
+      0,
+      0.5,
+      1
+    ],
+    "af_3": [
+      0,
+      0.5,
+      1
+    ],
+    "af_4": [
+      0,
+      0.5,
+      1
+    ],
+    "bf_1": [
+      0,
+      0.5,
+      1
+    ],
+    "bf_2": [
+      0,
+      0.5,
+      1
+    ],
+    "bf_3": [
+      0,
+      0.5,
+      1
+    ],
+    "bf_4": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "horizon_years": 32,
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "optuna": "4.3.0",
+  "python": "3.12.7",
+  "file_hashes": {
+    "data_ea_us/ea_us_monthly_panel.csv": "fe7df4d3367ea24deb4970ceb1cc7e6994464a472ea58e12de081abf1f42782c",
+    "ea_us_estimation.py": "1519eb96273788bbd1aff5c1646ca03436f177190a7cec9b59bc640d0c623341",
+    "particle_filter.py": "ae7f83b1010ab267a4ac20a322f3180032ce3a6024b696867f2e381a4f9f7f9a",
+    "utils.py": "88f8900679aceaf8f69dd64500c6fa16097bd62bc05e23a34bbe86b29bad9396",
+    "scripts/optimize_ea_us.py": "c45e76e6f825b8fd134e55e1e42591aa2d1372a5f495ec50b4548def1553afad"
+  },
+  "elapsed_seconds": 10759.62221812,
+  "trial_counts": {
+    "COMPLETE": 3085,
+    "PRUNED": 53
+  },
+  "updated_at_utc": "2026-11-12T15:28:56.640912+00:00",
+  "best_trial": 2111,
+  "best_value": -534.6727905273438,
+  "finished_at_utc": "2026-11-12T15:28:56.637306+00:00",
+  "replay_score": -534.6727905273438
+}

@@ -1,0 +1,5 @@
+factor,indicator,n,pearson_r
+Y1,g20_cli_12m_mean,282,0.09348255046468981
+Y2,brent_wti_log_change_pct,282,0.11548751185604021
+Y3,jp_production_yoy_pct,282,0.08196852029029944
+Y4,us_production_yoy_pct,282,0.43535764386978903

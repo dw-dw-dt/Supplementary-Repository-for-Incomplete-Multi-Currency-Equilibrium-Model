@@ -1,0 +1,5 @@
+data_2/*.csv -text
+data_ea_us/raw/* -text
+data_ea_us/ea_us_monthly_panel.csv text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
